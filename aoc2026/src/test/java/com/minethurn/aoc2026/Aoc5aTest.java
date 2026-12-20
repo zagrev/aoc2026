@@ -17,7 +17,8 @@ import org.junit.jupiter.params.provider.CsvSource;
 /**
  *
  */
-@SuppressWarnings("static-method")
+@SuppressWarnings(
+{ "static-method", "boxing" })
 class Aoc5aTest
 {
    /**
@@ -104,7 +105,7 @@ class Aoc5aTest
    {
       final Aoc5a aoc = new Aoc5a();
       aoc.setPcb(pcb);
-      final int actualCost = aoc.determinePrintCost();
+      final long actualCost = aoc.determinePrintCost();
 
       assertEquals(expectedCost, actualCost);
    }

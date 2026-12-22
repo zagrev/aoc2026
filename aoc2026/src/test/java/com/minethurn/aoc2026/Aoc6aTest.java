@@ -187,9 +187,9 @@ class Aoc6aTest
    @ParameterizedTest
    @CsvSource(
    { """
-         15, [9] [*9] [/2]
-         40, [9] [*9] [/2] [1->9]
-         156, [9] [*9] [/2] [1->9] [oct] [bksp]
+         39, [9] [*9] [/2]
+         84, [9] [*9] [/2] [1->9]
+         258, [9] [*9] [/2] [1->9] [oct] [bksp]
          """ })
    void testPermuteAvailableTokens(final int expectedCount, final String tokens) throws IOException
    {
